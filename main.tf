@@ -66,7 +66,7 @@ resource "aws_security_group" "webSg" {
 }
 
 resource "aws_s3_bucket" "example" {
-  bucket = "lb-bucket.1"
+  bucket = "lb-bucket.2"
 }
 
 resource "aws_instance" "webserver1" {
